@@ -1,4 +1,4 @@
-# My menu
+# Navigation
 * [Home][home]
 * [Importing][importing]
 * [Array creation][creation]
