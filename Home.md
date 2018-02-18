@@ -1,7 +1,7 @@
 # Welcome to the python Array-simplified package wiki!
 Here is the list of the functionality that the ArrayPack simplifies about arrays:
 
-* Array initialization
+* [Array Creation](https://github.com/Saverio11/pythonArray-simplified/wiki/Array-Creation)
 * Array editing
 * Array deleting
 * Array sorting
