@@ -1,8 +1,8 @@
 # Welcome to the python Array-simplified package wiki!
 Here is the list of the functionality that the ArrayPack simplifies about arrays:
 
-* [Importing in the code](https://github.com/Saverio11/pythonArray-simplified/wiki/Importing)
-* [Array Creation](https://github.com/Saverio11/pythonArray-simplified/wiki/Array-Creation)
+* [Implementing in the code](https://github.com/Saverio11/pythonArray-simplified/wiki/Decide-what-to-use:-importing-modules,-submodules-and-single-functions)
+* [The Generic Module](https://github.com/Saverio11/pythonArray-simplified/wiki/The-Generic-Module)
 * Array editing
 * Array deleting
 * Array sorting
